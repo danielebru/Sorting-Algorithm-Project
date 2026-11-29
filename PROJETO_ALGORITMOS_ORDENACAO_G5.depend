@@ -1,0 +1,27 @@
+# depslib dependency file v1.0
+1795954628 source:c:\users\bruna daniele\documents\projeto_algoritmos_ordenacao_g5\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	"arquivo.h"
+	"selection.h"
+	"treesort_avl.h"
+
+1795905663 c:\users\bruna daniele\documents\projeto_algoritmos_ordenacao_g5\selection.h
+
+1795879114 source:c:\users\bruna daniele\documents\projeto_algoritmos_ordenacao_g5\selection.c
+	"selection.h"
+
+1795954858 c:\users\bruna daniele\documents\projeto_algoritmos_ordenacao_g5\arquivo.h
+
+1795954872 source:c:\users\bruna daniele\documents\projeto_algoritmos_ordenacao_g5\arquivo.c
+	<stdio.h>
+	"arquivo.h"
+
+1795909635 c:\users\bruna daniele\documents\projeto_algoritmos_ordenacao_g5\treesort_avl.h
+
+1795952354 source:c:\users\bruna daniele\documents\projeto_algoritmos_ordenacao_g5\treesort_avl.c
+	<stdio.h>
+	<stdlib.h>
+	"treesort_avl.h"
+

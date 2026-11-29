@@ -1,0 +1,11 @@
+Arquivo                     n    Inicio(s)       Fim(s)     Tempo(s)
+dados/dados1.txt        50000       2.5880       3.5310       0.9430
+dados/dados2.txt       100000       3.5460       7.1960       3.6500
+dados/dados3.txt       150000       7.2220      15.4850       8.2630
+dados/dados4.txt       200000      15.5180      30.1900      14.6720
+dados/dados5.txt       250000      30.2440      52.9650      22.7210
+dados/dados6.txt       300000      53.0170      85.9110      32.8940
+dados/dados7.txt       350000      85.9670     132.0780      46.1110
+dados/dados8.txt       400000     132.1430     193.4390      61.2960
+dados/dados9.txt       450000     193.5220     271.0830      77.5610
+dados/dados10.txt      500000     271.1650     365.0710      93.9060
